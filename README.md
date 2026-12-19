@@ -1,7 +1,8 @@
 # Snoozed It in the Dream
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-Two%20Hours%20Late%2C%20One%20Perfect%20Excuse-blue)](https://make.fun/competitions/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3)
-[![GitHub repository](https://img.shields.io/badge/GitHub-miuoas47--gif%2Ftwo--hours--ec3588d3--v3--20261219-black)](https://github.com/miuoas47-gif/two-hours-ec3588d3-v3-20261219)
+[![make.fun · u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3](https://make.fun/badge/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3.svg)](https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3)
+[![rank](https://make.fun/badge/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3/miuoas47-gif/two-hours-ec3588d3-v3-20261219/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3)
+[![reward](https://make.fun/badge/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3/miuoas47-gif/two-hours-ec3588d3-v3-20261219/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3)
 
 Entry for the make.fun competition
 [u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3](https://make.fun/competitions/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3)
